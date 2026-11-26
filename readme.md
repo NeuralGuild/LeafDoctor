@@ -96,7 +96,7 @@ leafdoctor/
 ### 1. Clone & Install Dependencies
 
 ```bash
-git clone https://github.com/<your-username>/LeafDoctor.git
+git clone https://github.com/kkrkalyan22/LeafDoctor.git
 cd LeafDoctor
 python -m venv .venv
 source .venv/bin/activate   # Windows: .venv\Scripts\activate

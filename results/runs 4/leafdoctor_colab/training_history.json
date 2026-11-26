@@ -1,0 +1,124 @@
+{
+  "config": {
+    "task": "binary",
+    "train_dirs": [
+      "data/plantdoc/train"
+    ],
+    "val_dir": "data/plantdoc/test",
+    "img_size": 224,
+    "num_workers": 2,
+    "backbone": "vit_base_patch14_reg4_dinov2.lvd142m",
+    "pretrained": true,
+    "drop_rate": 0.2,
+    "drop_path_rate": 0.15,
+    "head_hidden_dim": 512,
+    "focal_gamma": 2.0,
+    "label_smoothing": 0.05,
+    "use_class_weights": true,
+    "use_weighted_sampler": true,
+    "epochs": 10,
+    "warmup_epochs": 3,
+    "batch_size": 32,
+    "head_lr": 0.0003,
+    "backbone_lr": 1e-05,
+    "layer_decay": 0.75,
+    "weight_decay": 0.05,
+    "grad_clip_norm": 1.0,
+    "early_stopping_patience": 7,
+    "seed": 42,
+    "use_amp": true,
+    "output_dir": "runs/leafdoctor_colab"
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.09942189568321999,
+      "val_loss": 0.04553679162162846,
+      "accuracy": 0.9194915254237288,
+      "macro_f1": 0.9155476033524814,
+      "weighted_f1": 0.9198781844503218,
+      "auroc": 0.9788432267884322
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.08405427502034461,
+      "val_loss": 0.0468896184495445,
+      "accuracy": 0.923728813559322,
+      "macro_f1": 0.9188259573492319,
+      "weighted_f1": 0.9235597495520775,
+      "auroc": 0.9819254185692542
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.08106595548252536,
+      "val_loss": 0.03848247687821671,
+      "accuracy": 0.9322033898305084,
+      "macro_f1": 0.9287439613526569,
+      "weighted_f1": 0.9324694997134201,
+      "auroc": 0.9853881278538813
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.07699214524193985,
+      "val_loss": 0.033611249328606714,
+      "accuracy": 0.9533898305084746,
+      "macro_f1": 0.9509142133227447,
+      "weighted_f1": 0.9535299597831385,
+      "auroc": 0.9889649923896499
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.06675109364194413,
+      "val_loss": 0.03566334739138009,
+      "accuracy": 0.9322033898305084,
+      "macro_f1": 0.9292777944261312,
+      "weighted_f1": 0.9326909890645713,
+      "auroc": 0.9900304414003044
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.06116523302785338,
+      "val_loss": 0.029340622015297413,
+      "accuracy": 0.9576271186440678,
+      "macro_f1": 0.954903309638462,
+      "weighted_f1": 0.9575331941955986,
+      "auroc": 0.9931506849315068
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.052193915292824786,
+      "val_loss": 0.02554499171082309,
+      "accuracy": 0.9533898305084746,
+      "macro_f1": 0.9509142133227447,
+      "weighted_f1": 0.9535299597831385,
+      "auroc": 0.9945966514459665
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.04674317029445139,
+      "val_loss": 0.023991244186063188,
+      "accuracy": 0.9576271186440678,
+      "macro_f1": 0.9554649758454106,
+      "weighted_f1": 0.9577934373208876,
+      "auroc": 0.9952815829528159
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.04923799085392527,
+      "val_loss": 0.023756846131449093,
+      "accuracy": 0.961864406779661,
+      "macro_f1": 0.9596742040211881,
+      "weighted_f1": 0.9619042286479969,
+      "auroc": 0.9952054794520548
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.04706340498762996,
+      "val_loss": 0.023365256207860945,
+      "accuracy": 0.961864406779661,
+      "macro_f1": 0.9596742040211881,
+      "weighted_f1": 0.9619042286479969,
+      "auroc": 0.9952435312024352
+    }
+  ]
+}
